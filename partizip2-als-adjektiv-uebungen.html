@@ -503,6 +503,10 @@ input.blank.xl { width: 220px; }
 html[data-theme="dark"] .tab-banner { box-shadow: 0 2px 8px rgba(0,0,0,0.45); }
 html[data-theme="dark"] body { color: #c6cade; }
 html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="dark"] select, html[data-theme="dark"] textarea { color: inherit; }
+/* FB-ENTDECK-STICKY — die Beispielsaetze im Entdecken-Teil bleiben beim Scrollen
+   oben stehen, die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+.fb-entdeck-sticky { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+.container { overflow: hidden; overflow: clip; }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -554,7 +558,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <div class="section active" id="sec-0">
   <div class="section-title">📖 Entdecken – Was fällt dir auf?</div>
 
-  <div class="entdeck-intro">
+  <div class="entdeck-intro fb-entdeck-sticky">
     Das Mittagessen wurde <span class="hl">aufgegessen</span>. → Das <span class="hl">aufgegessene</span> Mittagessen …<br>
     Das Auto wurde <span class="hl">gestohlen</span>. → Das <span class="hl">gestohlene</span> Auto wurde gefunden.<br>
     Die Frau hat sich <span class="hl">verletzt</span>. → Die <span class="hl">verletzte</span> Frau kam ins Krankenhaus.<br>

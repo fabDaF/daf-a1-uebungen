@@ -671,6 +671,10 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .sp-intro { color: var(--sp-muted); line-height: 1.6; margin: 0 0 14px; }
 .sp-cue .sp-luecke:empty { display: none; }
 #sec-sprechen { padding: 0 0 10px; }
+/* FB-ENTDECK-STICKY — die Beispielsaetze im Entdecken-Teil bleiben beim Scrollen
+   oben stehen, die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+.fb-entdeck-sticky { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+.container { overflow: hidden; overflow: clip; }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -739,7 +743,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
             <figcaption style="font-size:0.8em;color:var(--tx-555);margin-top:4px;">der 15. (fünfzehnte)</figcaption>
           </figure>
         </div>
-<div class="entdeck-intro">
+<div class="entdeck-intro fb-entdeck-sticky">
             <h3>&#128270; Schau genau hin! Was f&auml;llt dir auf?</h3>
             <p>Heute ist <span class="hl">der erste</span> Januar.<br>
             Mein Geburtstag ist <span class="hl">am dreizehnten</span> Januar.<br>

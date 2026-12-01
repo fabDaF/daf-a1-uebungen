@@ -609,6 +609,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .container { overflow: hidden; overflow: clip; }
 .wortbank { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
 @media (max-width: 600px) { .wortbank { padding: 8px; gap: 6px; } .wortbank-chip { padding: 3px 9px; font-size: 0.85em; } }
+/* FB-ENTDECK-STICKY — die Beispielsaetze im Entdecken-Teil bleiben beim Scrollen
+   oben stehen, die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+.fb-entdeck-sticky { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -657,7 +660,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <!-- ════════════════════ TAB 0: ENTDECKUNG ════════════════════ -->
     <div class="section active" id="sec-0">
         <div style="padding: 28px 30px;">
-            <div class="intro-box">
+            <div class="intro-box fb-entdeck-sticky">
                 <p><span class="hl">Ich bin</span> Anna. <span class="hl">Thomas ist</span> Arzt. <span class="hl">Wir sind</span> glücklich.</p>
                 <p><span class="hl">Ich habe</span> eine Katze. <span class="hl">Er hat</span> kein Geld. <span class="hl">Wir haben</span> Zeit.</p>
             </div>

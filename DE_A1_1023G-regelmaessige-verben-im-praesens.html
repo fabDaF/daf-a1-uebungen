@@ -703,6 +703,10 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .sp-intro { color: var(--sp-muted); line-height: 1.6; margin: 0 0 14px; }
 .sp-cue .sp-luecke:empty { display: none; }
 #sec-sprechen { padding: 0 0 10px; }
+/* FB-ENTDECK-STICKY — die Beispielsaetze im Entdecken-Teil bleiben beim Scrollen
+   oben stehen, die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+.fb-entdeck-sticky { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+.container { overflow: hidden; overflow: clip; }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -768,7 +772,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
                 <span style="font-size:0.82em; color:var(--tx-667eea); font-weight:600;">„Freut mich!“ — Neue Kollegin</span>
             </div>
         </div>
-        <div class="entdeck-intro">
+        <div class="entdeck-intro fb-entdeck-sticky">
             <h3>&#128064; Schau dir diese S&auml;tze an:</h3>
             <p><span class="hl">Ich</span> <b>lerne</b> Deutsch. &mdash; <span class="hl">Du</span> <b>lernst</b> schnell. &mdash; <span class="hl">Er</span> <b>lernt</b> jeden Tag.</p>
             <p><span class="hl">Wir</span> <b>lernen</b> zusammen. &mdash; <span class="hl">Ihr</span> <b>lernt</b> gut. &mdash; <span class="hl">Sie</span> <b>lernen</b> viel.</p>
