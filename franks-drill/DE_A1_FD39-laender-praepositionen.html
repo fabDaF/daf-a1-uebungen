@@ -497,10 +497,12 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
             </thead>
             <tbody>
                 <tr><td class="row-label">Herkunft</td> <td class="ohne">aus Deutschland</td> <td class="dat">aus der Schweiz / aus dem Iran / aus den USA</td> <td class="akk">—</td></tr>
-                <tr><td class="row-label">Ort</td>       <td class="ohne">in Italien</td>       <td class="dat">in der Türkei / in dem Iran / in den USA</td>    <td class="akk">—</td></tr>
+                <tr><td class="row-label">Ort</td>       <td class="ohne">in Italien</td>       <td class="dat">in der Türkei / <strong>im</strong> Iran / in den USA</td>    <td class="akk">—</td></tr>
                 <tr><td class="row-label">Ziel</td>     <td class="ohne">nach Frankreich</td> <td class="akk" colspan="2">in die Schweiz / in den Iran / in die USA</td></tr>
             </tbody>
         </table>
+
+        <p class="sonderfall">⚠️ <strong>in + dem = im — immer.</strong> Nie „in dem Irak“, sondern <em>im Irak, im Iran, im Libanon, im Sudan, im Jemen</em>.</p>
 
         <p class="sonderfall">⚠️ <strong>Städte haben nie einen Artikel.</strong> Berlin, Paris, Rom, Tokio — alle ohne Artikel. Herkunft immer <em>aus</em>, Ziel immer <em>nach</em>, Ort immer <em>in</em>. <em>Ich fliege nach Paris</em>, nicht „in Paris“ als Ziel.</p>
 
@@ -511,7 +513,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
             <span class="form dat">maskulin (selten):</span> der Iran, der Irak, der Sudan, der Libanon, der Tschad, der Jemen<br>
             <span class="form dat">Plural:</span> die USA, die Niederlande, die Philippinen, die Bahamas, die Vereinigten Arabischen Emirate
         </div>
-        <p class="sonderfall">ℹ️ Im Drill tippst du in Runde 1 nur die Präposition (aus/nach/in), in Runde 2 nur den Artikel (der/dem/den/die). Runde 3 mischt beides.</p>
+        <p class="sonderfall">ℹ️ Im Drill tippst du in Runde 1 nur die Präposition (aus/nach/in), in Runde 2 nur den Artikel (der/dem/den/die) — bei maskulinen Ländern als Ort tippst du <em>im</em>. Runde 3 mischt beides.</p>
 
         <div class="typ-legend">
             <span class="typ-chip ohne"><span class="dot"></span>ohne Artikel</span>
@@ -569,7 +571,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div id="cards-2"></div>
     <div class="runden-ende" id="ende-2">
         <h3>🏆 Runde 2 geschafft!</h3>
-        <p>16 Artikel gesetzt. Dativ nach <em>aus</em> und nach <em>in</em> als Ort (der/dem/den), Akkusativ nach <em>in</em> als Ziel (die/den/die). Die Entscheidung Dativ vs. Akkusativ ist dieselbe wie bei den Wechselpräpositionen aus FD28 — statisch vs. Bewegung.</p>
+        <p>16 Artikel gesetzt. Dativ nach <em>aus</em> und nach <em>in</em> als Ort (der/im/den), Akkusativ nach <em>in</em> als Ziel (die/den/die). Die Entscheidung Dativ vs. Akkusativ ist dieselbe wie bei den Wechselpräpositionen aus FD28 — statisch vs. Bewegung.</p>
         <div class="stats">
             <div class="stat-box"><span class="stat-num" id="ende-time-2">00:00</span><span class="stat-lbl">Zeit</span></div>
             <div class="stat-box"><span class="stat-num" id="ende-streak-2">0</span><span class="stat-lbl">Längste Streak</span></div>
@@ -665,7 +667,7 @@ var DRILL = {
         // Maskulin Dativ: 3
         { k:"dat", ans:"dem", pre:"Er kommt aus ",                 post:" Iran.",                  e:"🇮🇷" },
         { k:"dat", ans:"dem", pre:"Sie ist aus ",                  post:" Sudan.",                 e:"🇸🇩" },
-        { k:"dat", ans:"dem", pre:"Wir waren letzten Monat in ",   post:" Irak.",                  e:"🇮🇶" },
+        { k:"dat", ans:"im",  pre:"Wir waren letzten Monat ",      post:" Irak.",                  e:"🇮🇶" },
         // Plural Dativ: 3
         { k:"dat", ans:"den", pre:"Sie kommt aus ",                post:" USA.",                   e:"🇺🇸" },
         { k:"dat", ans:"den", pre:"Ich lebe seit 2020 in ",        post:" Niederlanden.",          e:"🇳🇱" },
